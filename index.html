@@ -15,8 +15,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="preload" as="image" href="remember-by-cheyenne-cleveland-book-cover.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="remember-by-cheyenne-cleveland-book-cover-520.webp" imagesrcset="remember-by-cheyenne-cleveland-book-cover-360.webp 360w, remember-by-cheyenne-cleveland-book-cover-520.webp 520w, remember-by-cheyenne-cleveland-book-cover-700.webp 700w" imagesizes="(max-width: 860px) min(82vw, 390px), (max-width: 1040px) 310px, 350px" fetchpriority="high">
   <link rel="alternate" type="application/pdf" href="remember-chapter-one-teaser.pdf" title="Remember Chapter One teaser PDF">
   <link rel="alternate" type="text/plain" href="llms.txt" title="AI-readable summary for Remember">
 
@@ -291,9 +290,47 @@
     .toast{position:fixed;z-index:300;left:50%;bottom:calc(var(--bottom-height) + 18px);transform:translateX(-50%) translateY(20px);opacity:0;padding:11px 15px;border-radius:999px;background:#0a1712;color:#fff;border:1px solid rgba(79,213,155,.3);font:750 12px var(--ui-font);transition:.2s ease;pointer-events:none}
     .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
+
+    .availability-pill{
+      align-self:flex-start;
+      margin:0 0 14px;
+      padding:7px 11px;
+      border:1px solid rgba(79,213,155,.38);
+      border-radius:999px;
+      background:rgba(25,164,111,.12);
+      color:#a8f1cf;
+      font:850 10px/1 var(--ui-font);
+      letter-spacing:.14em;
+      text-transform:uppercase;
+    }
+    .book-section{
+      content-visibility:auto;
+      contain-intrinsic-size:auto 760px;
+    }
+    .chapter-page{
+      contain-intrinsic-size:auto 7200px;
+    }
+    .action-card.primary{
+      box-shadow:0 18px 55px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.03);
+    }
+    .action-card.primary .action-links a{
+      min-height:48px;
+    }
+    @media(max-width:620px){
+      .buy-button{display:flex;padding:0 11px;min-height:38px;font-size:11px}
+      .header-actions{gap:4px}
+      .availability-pill{margin-bottom:12px}
+    }
+    @media(max-width:390px){
+      #bookmarkButton{display:none}
+      .brand-title{max-width:76px}
+      .icon-button{width:38px;min-height:38px}
+      .buy-button{padding:0 10px}
+    }
+
     @media(max-width:1040px){.cover-page{grid-template-columns:minmax(330px,.9fr) minmax(390px,1.1fr)}.cover-art-wrap{padding:34px}.cover-art{width:min(100%,310px)}.cover-intro{padding:44px}}
     @media(max-width:860px){.current-section{display:none}.header-row{grid-template-columns:minmax(0,1fr) auto}.book-page{width:min(100%,760px)}.cover-page{grid-template-columns:1fr;min-height:auto}.cover-art-wrap{padding:30px 24px;min-height:66svh;border-right:0;border-bottom:1px solid rgba(255,255,255,.055)}.cover-art{max-height:60svh;width:min(82vw,390px)}.cover-intro{padding:42px clamp(24px,8vw,70px) 58px}.cover-intro h1{font-size:clamp(54px,15vw,88px)}.action-grid{grid-template-columns:1fr}.action-card{min-height:auto}.proof-row{grid-template-columns:1fr}}
-    @media(max-width:620px){:root{--header-height:58px;--bottom-height:56px;--reading-size:18px;--reading-line:1.74}.reader-shell{padding-left:0;padding-right:0;padding-top:calc(var(--header-height) + env(safe-area-inset-top))}.book-page{border-radius:0;border-left:0;border-right:0}.brand-mark{display:none}.brand-author{display:none}.brand-title{font-size:13px}.header-actions{gap:5px}.buy-button{display:none}.icon-button{width:40px;min-height:40px}.cover-page{min-height:calc(100svh - var(--header-height))}.cover-art-wrap{min-height:57svh}.cover-intro{padding:34px 22px 50px}.cover-actions{display:grid}.primary-cta,.secondary-cta,.tertiary-cta{width:100%}.book-content{padding:52px 24px 76px}.book-section{padding-bottom:74px}.book-section+.book-section{padding-top:54px}.book-section h2{font-size:34px}.conversion-section{margin-left:-24px;margin-right:-24px;margin-bottom:-76px;padding:54px 24px 72px}.progress-meta{grid-template-columns:auto 1fr}.chapter-mini{display:none}.resume-toast{align-items:flex-start;flex-direction:column}.resume-actions{width:100%}.resume-actions button{flex:1}.share-row{align-items:flex-start;flex-direction:column}}
+    @media(max-width:620px){:root{--header-height:58px;--bottom-height:56px;--reading-size:18px;--reading-line:1.74}.reader-shell{padding-left:0;padding-right:0;padding-top:calc(var(--header-height) + env(safe-area-inset-top))}.book-page{border-radius:0;border-left:0;border-right:0}.brand-mark{display:none}.brand-author{display:none}.brand-title{font-size:13px}.header-actions{gap:4px}.buy-button{display:flex}.icon-button{width:40px;min-height:40px}.cover-page{min-height:calc(100svh - var(--header-height))}.cover-art-wrap{min-height:57svh}.cover-intro{padding:34px 22px 50px}.cover-actions{display:grid}.primary-cta,.secondary-cta,.tertiary-cta{width:100%}.book-content{padding:52px 24px 76px}.book-section{padding-bottom:74px}.book-section+.book-section{padding-top:54px}.book-section h2{font-size:34px}.conversion-section{margin-left:-24px;margin-right:-24px;margin-bottom:-76px;padding:54px 24px 72px}.progress-meta{grid-template-columns:auto 1fr}.chapter-mini{display:none}.resume-toast{align-items:flex-start;flex-direction:column}.resume-actions{width:100%}.resume-actions button{flex:1}.share-row{align-items:flex-start;flex-direction:column}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
     @media print{.reader-header,.reader-bottom,.overlay,.resume-toast,.cover-actions,.quick-links,.conversion-section{display:none!important}body{background:#fff;padding:0}.reader-shell{padding:0}.book-page{box-shadow:none;border:0;width:100%}}
   </style>
@@ -303,13 +340,13 @@
 
   <header class="reader-header" aria-label="Ebook reader toolbar">
     <div class="header-row">
-      <a class="brand" href="#cover" aria-label="Go to Remember cover">
+      <a class="brand" href="#cover">
         <span class="brand-mark" aria-hidden="true">R</span>
         <span class="brand-copy"><span class="brand-title">Remember</span><span class="brand-author">Cheyenne Cleveland</span></span>
       </a>
       <div class="current-section" id="currentSection">Book preview</div>
       <div class="header-actions">
-        <a class="buy-button" href="#continue-reading">Buy the book</a>
+        <a class="buy-button" href="#continue-reading">Buy now</a>
         <button class="icon-button" id="bookmarkButton" type="button" aria-label="Save reading position" title="Save reading position">☆</button>
         <button class="icon-button" id="settingsButton" type="button" aria-label="Reading settings" aria-controls="settingsOverlay" aria-expanded="false" title="Reading settings">Aa</button>
         <button class="icon-button" id="tocButton" type="button" aria-label="Open table of contents" aria-controls="tocOverlay" aria-expanded="false" title="Table of contents">☰</button>
@@ -327,16 +364,17 @@
     <div class="book-page">
       <section class="cover-page" id="cover" data-reader-section="true" data-title="Cover" aria-labelledby="cover-title">
         <div class="cover-art-wrap">
-          <img class="cover-art" src="remember-by-cheyenne-cleveland-book-cover.webp" width="1324" height="2047" fetchpriority="high" decoding="async" alt="Book cover of Remember by Cheyenne Cleveland">
+          <img class="cover-art" src="remember-by-cheyenne-cleveland-book-cover-520.webp" srcset="remember-by-cheyenne-cleveland-book-cover-360.webp 360w, remember-by-cheyenne-cleveland-book-cover-520.webp 520w, remember-by-cheyenne-cleveland-book-cover-700.webp 700w" sizes="(max-width: 860px) min(82vw, 390px), (max-width: 1040px) 310px, 350px" width="520" height="804" fetchpriority="high" decoding="async" alt="Book cover of Remember by Cheyenne Cleveland">
         </div>
         <div class="cover-intro">
+          <p class="availability-pill">Available now</p>
           <p class="eyebrow">Free Chapter One preview</p>
           <h1 id="cover-title">Remember</h1>
           <p class="subtitle">Her dreams are memories. Her memories are dangerous.</p>
           <p class="byline">Cheyenne Cleveland</p>
           <div class="cover-actions">
             <a class="primary-cta" href="#chapter-one">Start reading</a>
-            <a class="secondary-cta" href="#continue-reading">Buy the full book</a>
+            <a class="secondary-cta" href="#continue-reading">Buy <em>Remember</em> now</a>
             <a class="tertiary-cta" href="https://dashboard.mailerlite.com/forms/1358350/150614043386710009/share" target="_blank" rel="noopener noreferrer">Join Cheyenne’s reader list ↗</a>
           </div>
           <p class="reading-note">Your reading position and display settings are saved on this device. The preview text is presented without rewriting, editing, or changing the author’s words.</p>
@@ -479,7 +517,6 @@
   <ol>
     <li><strong>Share with friends or on social media!</strong> As a reader, your opinion of a book holds a lot of weight. Word of mouth is a type of marketing that authors can only dream of, because YOU have all the control. A friend’s recommendation means far more than any social media post of blog. So if you want to help this book make waves and reach more readers, please do tell your friends!</li>
     <li><strong>Add it to your Goodreads TBR</strong> – this lets your friends on Goodreads know about the story and your excitement about it.</li>
-    <li><strong>Preorder!</strong> The eBook is available to preorder through Amazon KDP before the official release date. Paperback copies will be available to purchase after February 26, 2025.</li>
     <li><strong>Tell your library!</strong> Request that this title be available to read at your local library so other readers in your area can enjoy this story too!</li>
   </ol>
   <p>If you’ve made it this far, THANK YOU for your support and enthusiasm. It makes what I do as an indie author possible.</p>
@@ -491,15 +528,15 @@
         <section class="conversion-section" id="continue-reading" data-reader-section="true" data-title="Buy and follow" aria-labelledby="continue-heading">
           <div class="conversion-head">
             <p class="eyebrow">Continue Reyna’s story</p>
-            <h2 id="continue-heading">Ready to read the rest of <em>Remember</em>?</h2>
-            <p>Choose where to buy the full book, join Cheyenne’s reader list, or follow her official pages.</p>
+            <h2 id="continue-heading">Buy <em>Remember</em> and continue Reyna’s story.</h2>
+            <p>The complete book is available now. Choose your preferred retailer, join Cheyenne’s reader list, or follow her official pages.</p>
           </div>
 
           <div class="action-grid">
             <section class="action-card primary" aria-labelledby="buy-heading">
               <div class="action-icon" aria-hidden="true">B</div>
-              <h3 id="buy-heading">Buy the full book</h3>
-              <p>Choose your preferred format or retailer.</p>
+              <h3 id="buy-heading">Buy <em>Remember</em> now</h3>
+              <p>Available now in paperback and eBook formats.</p>
               <div class="action-links">
                 <a href="https://www.amazon.com/dp/B0G5HDNZ91" target="_blank" rel="noopener noreferrer">Amazon Paperback</a>
                 <a href="https://www.amazon.com/dp/B0G5637RGJ" target="_blank" rel="noopener noreferrer">Kindle eBook</a>
@@ -515,7 +552,6 @@
               <div class="action-links">
                 <a href="https://dashboard.mailerlite.com/forms/1358350/150614043386710009/share" target="_blank" rel="noopener noreferrer">Join Cheyenne’s email list</a>
                 <a href="https://www.goodreads.com/book/show/244809599/reviews?reviewFilters=eyJhZnRlciI6Ik5UTXNNVGMzTVRBeE56TXdORE13TlEifQ%3D%3D" target="_blank" rel="noopener noreferrer">Read Goodreads reviews</a>
-                <a href="remember-chapter-one-teaser.pdf" target="_blank" rel="noopener">View the original teaser PDF</a>
               </div>
             </section>
 
@@ -572,7 +608,7 @@
         <a class="toc-link" href="#continue-reading">Buy, join and follow</a>
       </nav>
       <div class="drawer-cta">
-        <strong>Continue after the preview</strong>
+        <strong>Buy the complete book</strong>
         <a href="https://www.amazon.com/dp/B0G5HDNZ91" target="_blank" rel="noopener noreferrer">Buy paperback</a>
         <a href="https://www.amazon.com/dp/B0G5637RGJ" target="_blank" rel="noopener noreferrer">Buy Kindle eBook</a>
         <a href="https://dashboard.mailerlite.com/forms/1358350/150614043386710009/share" target="_blank" rel="noopener noreferrer">Join reader list</a>
@@ -596,31 +632,280 @@
   <script>
   (() => {
     'use strict';
-    const root=document.documentElement,body=document.body;
-    const storage={get(k,f=null){try{return localStorage.getItem(k)??f}catch{return f}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
-    const currentSection=document.getElementById('currentSection'),chapterMini=document.getElementById('chapterMini'),headerProgress=document.getElementById('headerProgress'),bottomProgress=document.getElementById('bottomProgress'),progressPercent=document.getElementById('progressPercent');
-    const sections=[...document.querySelectorAll('[data-reader-section="true"]')],tocLinks=[...document.querySelectorAll('.toc-link')];
-    const savedPosition=Number(storage.get('rememberReader.scrollY','0'))||0,resumeToast=document.getElementById('resumeToast'),toast=document.getElementById('toast');
-    let currentId='cover',scrollSaveTimer,toastTimer;
-    const titles={cover:'Cover','title-page':'Title page',copyright:'Copyright',dedication:'Dedication','chapter-one':'Chapter One','author-note':'Author note','continue-reading':'Buy and follow'};
-    function showToast(message){clearTimeout(toastTimer);toast.textContent=message;toast.classList.add('show');toastTimer=setTimeout(()=>toast.classList.remove('show'),1800)}
-    function setProgress(){const max=Math.max(1,document.documentElement.scrollHeight-innerHeight),value=Math.min(1,Math.max(0,scrollY/max)),pct=Math.round(value*100);headerProgress.style.width=`${pct}%`;bottomProgress.style.width=`${pct}%`;progressPercent.textContent=`${pct}%`;clearTimeout(scrollSaveTimer);scrollSaveTimer=setTimeout(()=>storage.set('rememberReader.scrollY',String(Math.round(scrollY))),180)}
-    const observer=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(!visible)return;currentId=visible.target.id;const title=titles[currentId]||visible.target.dataset.title||'Book preview';currentSection.textContent=title;chapterMini.textContent=title;tocLinks.forEach(link=>link.setAttribute('aria-current',link.hash===`#${currentId}`?'true':'false'))},{rootMargin:'-22% 0px -58% 0px',threshold:[0,.1,.25,.5]});
-    sections.forEach(s=>observer.observe(s));addEventListener('scroll',setProgress,{passive:true});addEventListener('resize',setProgress,{passive:true});setProgress();
-    function moveScreen(direction){const amount=Math.max(280,innerHeight*.78)*direction;scrollBy({top:amount,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
-    document.getElementById('previousPage').addEventListener('click',()=>moveScreen(-1));document.getElementById('nextPage').addEventListener('click',()=>moveScreen(1));
-    addEventListener('keydown',event=>{if(event.target.matches('input,textarea,select,button'))return;if(['ArrowRight','PageDown',' '].includes(event.key)){event.preventDefault();moveScreen(1)}if(['ArrowLeft','PageUp'].includes(event.key)){event.preventDefault();moveScreen(-1)}if(event.key==='Escape')closeOverlays()});
-    function openOverlay(id){closeOverlays();const overlay=document.getElementById(id);overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');document.getElementById(id==='tocOverlay'?'tocButton':'settingsButton').setAttribute('aria-expanded','true');overlay.querySelector('button,a')?.focus()}
-    function closeOverlays(){document.querySelectorAll('.overlay.open').forEach(o=>{o.classList.remove('open');o.setAttribute('aria-hidden','true')});document.getElementById('tocButton').setAttribute('aria-expanded','false');document.getElementById('settingsButton').setAttribute('aria-expanded','false')}
-    document.getElementById('tocButton').addEventListener('click',()=>openOverlay('tocOverlay'));document.getElementById('settingsButton').addEventListener('click',()=>openOverlay('settingsOverlay'));document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',closeOverlays));document.querySelectorAll('.overlay').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)closeOverlays()}));tocLinks.forEach(l=>l.addEventListener('click',closeOverlays));
-    let theme=storage.get('rememberReader.theme','light'),font=storage.get('rememberReader.font','serif'),width=storage.get('rememberReader.width','standard'),fontSize=Math.min(27,Math.max(15,Number(storage.get('rememberReader.fontSize',innerWidth<620?'18':'19'))||19));
-    function applySettings(){body.dataset.theme=theme;body.dataset.font=font;body.dataset.width=width;root.style.setProperty('--reading-size',`${fontSize}px`);document.getElementById('fontOutput').textContent=`${fontSize}px`;document.querySelectorAll('.theme-choice').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.value===theme)));document.querySelectorAll('.font-choice').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.value===font)));document.querySelectorAll('.width-choice').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.value===width)));storage.set('rememberReader.theme',theme);storage.set('rememberReader.font',font);storage.set('rememberReader.width',width);storage.set('rememberReader.fontSize',String(fontSize));setProgress()}
-    document.querySelectorAll('.theme-choice').forEach(b=>b.addEventListener('click',()=>{theme=b.dataset.value;applySettings()}));document.querySelectorAll('.font-choice').forEach(b=>b.addEventListener('click',()=>{font=b.dataset.value;applySettings()}));document.querySelectorAll('.width-choice').forEach(b=>b.addEventListener('click',()=>{width=b.dataset.value;applySettings()}));document.getElementById('fontSmaller').addEventListener('click',()=>{fontSize=Math.max(15,fontSize-1);applySettings()});document.getElementById('fontLarger').addEventListener('click',()=>{fontSize=Math.min(27,fontSize+1);applySettings()});document.getElementById('resetSettings').addEventListener('click',()=>{theme='light';font='serif';width='standard';fontSize=innerWidth<620?18:19;applySettings()});applySettings();
-    const bookmarkButton=document.getElementById('bookmarkButton');bookmarkButton.addEventListener('click',()=>{storage.set('rememberReader.bookmarkY',String(Math.round(scrollY)));storage.set('rememberReader.bookmarkSection',currentId);bookmarkButton.textContent='★';showToast('Reading position saved');setTimeout(()=>bookmarkButton.textContent='☆',1600)});bookmarkButton.addEventListener('dblclick',()=>{const y=Number(storage.get('rememberReader.bookmarkY','0'))||0;if(y>0)scrollTo({top:y,behavior:'smooth'})});
-    if(savedPosition>700&&location.hash==='')resumeToast.classList.add('show');document.getElementById('resumeYes').addEventListener('click',()=>{resumeToast.classList.remove('show');scrollTo({top:savedPosition,behavior:'smooth'})});document.getElementById('resumeNo').addEventListener('click',()=>{resumeToast.classList.remove('show');storage.set('rememberReader.scrollY','0');scrollTo({top:0,behavior:'smooth'})});
-    const shareData={title:'Remember by Cheyenne Cleveland',text:'Read the free Chapter One preview of Remember by Cheyenne Cleveland.',url:location.href.split('#')[0]};
-    document.getElementById('shareButton').addEventListener('click',async()=>{if(navigator.share){try{await navigator.share(shareData)}catch(e){if(e.name!=='AbortError')showToast('Sharing was not available')}}else{try{await navigator.clipboard.writeText(shareData.url);showToast('Preview link copied')}catch{showToast('Copy the link from your browser')}}});
-    document.getElementById('copyButton').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(shareData.url);showToast('Preview link copied')}catch{showToast('Copy the link from your browser')}});
+
+    const root = document.documentElement;
+    const body = document.body;
+    const storage = {
+      get(key, fallback = null) {
+        try { return localStorage.getItem(key) ?? fallback; }
+        catch { return fallback; }
+      },
+      set(key, value) {
+        try { localStorage.setItem(key, value); }
+        catch {}
+      }
+    };
+
+    const currentSection = document.getElementById('currentSection');
+    const chapterMini = document.getElementById('chapterMini');
+    const headerProgress = document.getElementById('headerProgress');
+    const bottomProgress = document.getElementById('bottomProgress');
+    const progressPercent = document.getElementById('progressPercent');
+    const sections = [...document.querySelectorAll('[data-reader-section="true"]')];
+    const tocLinks = [...document.querySelectorAll('.toc-link')];
+    const resumeToast = document.getElementById('resumeToast');
+    const toast = document.getElementById('toast');
+    const savedPosition = Number(storage.get('rememberReader.scrollY', '0')) || 0;
+
+    const titles = {
+      cover: 'Cover',
+      'title-page': 'Title page',
+      copyright: 'Copyright',
+      dedication: 'Dedication',
+      'chapter-one': 'Chapter One',
+      'author-note': 'Author note',
+      'continue-reading': 'Buy and follow'
+    };
+
+    let currentId = 'cover';
+    let maxScroll = 1;
+    let progressFrame = 0;
+    let scrollSaveTimer = 0;
+    let toastTimer = 0;
+
+    function showToast(message) {
+      clearTimeout(toastTimer);
+      toast.textContent = message;
+      toast.classList.add('show');
+      toastTimer = window.setTimeout(() => toast.classList.remove('show'), 1800);
+    }
+
+    function measurePage() {
+      maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    }
+
+    function renderProgress() {
+      progressFrame = 0;
+      const value = Math.min(1, Math.max(0, window.scrollY / maxScroll));
+      const percentage = Math.round(value * 100);
+      const width = `${percentage}%`;
+      headerProgress.style.width = width;
+      bottomProgress.style.width = width;
+      progressPercent.textContent = width;
+
+      clearTimeout(scrollSaveTimer);
+      scrollSaveTimer = window.setTimeout(() => {
+        storage.set('rememberReader.scrollY', String(Math.round(window.scrollY)));
+      }, 240);
+    }
+
+    function scheduleProgress() {
+      if (!progressFrame) progressFrame = requestAnimationFrame(renderProgress);
+    }
+
+    const sectionObserver = new IntersectionObserver(entries => {
+      let best = null;
+      for (const entry of entries) {
+        if (entry.isIntersecting && (!best || entry.intersectionRatio > best.intersectionRatio)) best = entry;
+      }
+      if (!best) return;
+
+      currentId = best.target.id;
+      const title = titles[currentId] || best.target.dataset.title || 'Book preview';
+      currentSection.textContent = title;
+      chapterMini.textContent = title;
+
+      for (const link of tocLinks) {
+        link.setAttribute('aria-current', link.hash === `#${currentId}` ? 'true' : 'false');
+      }
+    }, { rootMargin: '-22% 0px -58% 0px', threshold: [0, .1, .25, .5] });
+
+    for (const section of sections) sectionObserver.observe(section);
+
+    window.addEventListener('scroll', scheduleProgress, { passive: true });
+    window.addEventListener('resize', () => {
+      requestAnimationFrame(() => {
+        measurePage();
+        renderProgress();
+      });
+    }, { passive: true });
+
+    function moveScreen(direction) {
+      const amount = Math.max(280, window.innerHeight * .78) * direction;
+      window.scrollBy({
+        top: amount,
+        behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+      });
+    }
+
+    document.getElementById('previousPage').addEventListener('click', () => moveScreen(-1));
+    document.getElementById('nextPage').addEventListener('click', () => moveScreen(1));
+
+    window.addEventListener('keydown', event => {
+      if (event.target.matches('input, textarea, select, button')) return;
+      if (['ArrowRight', 'PageDown', ' '].includes(event.key)) {
+        event.preventDefault();
+        moveScreen(1);
+      }
+      if (['ArrowLeft', 'PageUp'].includes(event.key)) {
+        event.preventDefault();
+        moveScreen(-1);
+      }
+      if (event.key === 'Escape') closeOverlays();
+    });
+
+    function closeOverlays() {
+      for (const overlay of document.querySelectorAll('.overlay.open')) {
+        overlay.classList.remove('open');
+        overlay.setAttribute('aria-hidden', 'true');
+      }
+      document.getElementById('tocButton').setAttribute('aria-expanded', 'false');
+      document.getElementById('settingsButton').setAttribute('aria-expanded', 'false');
+    }
+
+    function openOverlay(id) {
+      closeOverlays();
+      const overlay = document.getElementById(id);
+      overlay.classList.add('open');
+      overlay.setAttribute('aria-hidden', 'false');
+      document.getElementById(id === 'tocOverlay' ? 'tocButton' : 'settingsButton')
+        .setAttribute('aria-expanded', 'true');
+      overlay.querySelector('button, a')?.focus();
+    }
+
+    document.getElementById('tocButton').addEventListener('click', () => openOverlay('tocOverlay'));
+    document.getElementById('settingsButton').addEventListener('click', () => openOverlay('settingsOverlay'));
+
+    for (const button of document.querySelectorAll('[data-close]')) button.addEventListener('click', closeOverlays);
+    for (const overlay of document.querySelectorAll('.overlay')) {
+      overlay.addEventListener('click', event => {
+        if (event.target === overlay) closeOverlays();
+      });
+    }
+    for (const link of tocLinks) link.addEventListener('click', closeOverlays);
+
+    let theme = storage.get('rememberReader.theme', 'light');
+    let font = storage.get('rememberReader.font', 'serif');
+    let width = storage.get('rememberReader.width', 'standard');
+    let fontSize = Math.min(
+      27,
+      Math.max(15, Number(storage.get('rememberReader.fontSize', window.innerWidth < 620 ? '18' : '19')) || 19)
+    );
+
+    function applySettings() {
+      body.dataset.theme = theme;
+      body.dataset.font = font;
+      body.dataset.width = width;
+      root.style.setProperty('--reading-size', `${fontSize}px`);
+      document.getElementById('fontOutput').textContent = `${fontSize}px`;
+
+      for (const button of document.querySelectorAll('.theme-choice')) {
+        button.setAttribute('aria-pressed', String(button.dataset.value === theme));
+      }
+      for (const button of document.querySelectorAll('.font-choice')) {
+        button.setAttribute('aria-pressed', String(button.dataset.value === font));
+      }
+      for (const button of document.querySelectorAll('.width-choice')) {
+        button.setAttribute('aria-pressed', String(button.dataset.value === width));
+      }
+
+      storage.set('rememberReader.theme', theme);
+      storage.set('rememberReader.font', font);
+      storage.set('rememberReader.width', width);
+      storage.set('rememberReader.fontSize', String(fontSize));
+
+      requestAnimationFrame(() => {
+        measurePage();
+        renderProgress();
+      });
+    }
+
+    for (const button of document.querySelectorAll('.theme-choice')) {
+      button.addEventListener('click', () => { theme = button.dataset.value; applySettings(); });
+    }
+    for (const button of document.querySelectorAll('.font-choice')) {
+      button.addEventListener('click', () => { font = button.dataset.value; applySettings(); });
+    }
+    for (const button of document.querySelectorAll('.width-choice')) {
+      button.addEventListener('click', () => { width = button.dataset.value; applySettings(); });
+    }
+
+    document.getElementById('fontSmaller').addEventListener('click', () => {
+      fontSize = Math.max(15, fontSize - 1);
+      applySettings();
+    });
+    document.getElementById('fontLarger').addEventListener('click', () => {
+      fontSize = Math.min(27, fontSize + 1);
+      applySettings();
+    });
+    document.getElementById('resetSettings').addEventListener('click', () => {
+      theme = 'light';
+      font = 'serif';
+      width = 'standard';
+      fontSize = window.innerWidth < 620 ? 18 : 19;
+      applySettings();
+    });
+
+    const bookmarkButton = document.getElementById('bookmarkButton');
+    bookmarkButton.addEventListener('click', () => {
+      storage.set('rememberReader.bookmarkY', String(Math.round(window.scrollY)));
+      storage.set('rememberReader.bookmarkSection', currentId);
+      bookmarkButton.textContent = '★';
+      showToast('Reading position saved');
+      window.setTimeout(() => { bookmarkButton.textContent = '☆'; }, 1600);
+    });
+    bookmarkButton.addEventListener('dblclick', () => {
+      const bookmarkY = Number(storage.get('rememberReader.bookmarkY', '0')) || 0;
+      if (bookmarkY > 0) window.scrollTo({ top: bookmarkY, behavior: 'smooth' });
+    });
+
+    if (savedPosition > 700 && location.hash === '') resumeToast.classList.add('show');
+    document.getElementById('resumeYes').addEventListener('click', () => {
+      resumeToast.classList.remove('show');
+      window.scrollTo({ top: savedPosition, behavior: 'smooth' });
+    });
+    document.getElementById('resumeNo').addEventListener('click', () => {
+      resumeToast.classList.remove('show');
+      storage.set('rememberReader.scrollY', '0');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    const shareData = {
+      title: 'Remember by Cheyenne Cleveland',
+      text: 'Read the free Chapter One preview of Remember by Cheyenne Cleveland.',
+      url: location.href.split('#')[0]
+    };
+
+    document.getElementById('shareButton').addEventListener('click', async () => {
+      if (navigator.share) {
+        try { await navigator.share(shareData); }
+        catch (error) {
+          if (error.name !== 'AbortError') showToast('Sharing was not available');
+        }
+        return;
+      }
+      try {
+        await navigator.clipboard.writeText(shareData.url);
+        showToast('Preview link copied');
+      } catch {
+        showToast('Copy the link from your browser');
+      }
+    });
+
+    document.getElementById('copyButton').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(shareData.url);
+        showToast('Preview link copied');
+      } catch {
+        showToast('Copy the link from your browser');
+      }
+    });
+
+    applySettings();
+    window.addEventListener('load', () => {
+      measurePage();
+      renderProgress();
+    }, { once: true });
   })();
   </script>
 </body>
